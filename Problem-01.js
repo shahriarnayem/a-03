@@ -1,3 +1,5 @@
+// Problem 1 start
+
 function newPrice(currentPrice, discount) {
     if (
         typeof currentPrice !== "number" || typeof discount !== "number" || discount < 0 || discount > 100
@@ -10,3 +12,4 @@ function newPrice(currentPrice, discount) {
     return newPrice.toFixed(3);
 }
 
+// Problem 1 end

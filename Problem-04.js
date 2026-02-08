@@ -1,3 +1,5 @@
+// Problem 4 start
+
 function gonoVote(array) {
     if(!Array.isArray(array)){
         return "Invalid";
@@ -24,6 +26,8 @@ function gonoVote(array) {
     }
     return false;
 }
+
+// Problem 4 end
 
 
 

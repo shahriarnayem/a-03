@@ -1,3 +1,5 @@
+// Problem 2 start
+
 function validOtp(otp) {
     if(typeof otp !== "string"){
         return "Invalid";
@@ -9,3 +11,5 @@ function validOtp(otp) {
     return false;
 
 }
+
+// Problem 2 end

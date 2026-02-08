@@ -1,3 +1,5 @@
+// Problem 5 start
+
 function analyzeText(text){
     if(typeof text !== "string" || text.length === 0){
         return "Invalid";
@@ -18,3 +20,5 @@ function analyzeText(text){
         token: totalCharsNoSpaces
     };
 }
+
+// Problem 5 end
